@@ -1,0 +1,1 @@
+This page is just to upload pictures via github
