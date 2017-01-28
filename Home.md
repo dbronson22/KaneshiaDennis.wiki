@@ -1,1 +1,1 @@
-This page is just to upload pictures via github
+![Dennis](file:///Users/DB3/Desktop/Dennis.jpg)This page is just to upload pictures via github
